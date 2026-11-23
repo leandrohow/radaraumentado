@@ -1,23 +1,15 @@
 {
-  "edicao": 6,
-  "data": "16 de novembro de 2026",
-  "chamada": "Semana curta: o Claude entrou nas reuniões e ganhou um modelo novo no topo, e as novidades de ChatGPT e Gemini não puderam ser conferidas na fonte oficial.",
+  "edicao": 7,
+  "data": "23 de novembro de 2026",
+  "chamada": "Semana de ajustes pequenos: a novidade que conta é o Claude passando a operar o computador nas empresas, e as notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial.",
   "itens": [
     {
-      "titulo": "Claude Meetings: o Claude entra na chamada do Google Meet (beta)",
+      "titulo": "Claude opera apps do seu computador nos planos Team e Enterprise",
       "plataforma": "Claude",
       "bloco": "orquestrador",
-      "o_que_e": "Em 12 de novembro a Anthropic começou a liberar em beta, nos planos Team e Enterprise, o Claude Meetings: o Claude entra numa chamada do Google Meet como participante visível, toma notas, responde perguntas e monta documentos, quadros e slides durante a reunião. Exige Google Calendar conectado; não grava áudio, mas salva transcrição, resumo e itens de ação, e sai da chamada se entrar alguém de fora da organização (no Enterprise, só se o admin não liberar).",
-      "o_que_muda_pra_voce": "Se você tem Team ou Enterprise, comece adicionando o Claude a uma única reunião interna recorrente, avisando os participantes antes (a própria Anthropic recomenda pedir consentimento para a transcrição), e só ligue a entrada automática depois disso. Antes de mandar o resumo ou os itens de ação para o time, aplique a prática de Responsabilidade das práticas de travessia, na régua: releia como se fosse assinar embaixo, porque vai. Organizações com ZDR, HIPAA ou CMEK ainda não têm acesso.",
-      "fonte_url": "https://support.claude.com/en/articles/18325154-use-claude-meetings"
-    },
-    {
-      "titulo": "Claude Fable 5.2 chega aos apps, com limite de uso no Pro",
-      "plataforma": "Claude",
-      "bloco": "executor",
-      "o_que_e": "Em 9 de novembro a Anthropic lançou o Claude Fable 5.2 nos apps do Claude e na API, com esforço médio como padrão e respostas até 30% mais rápidas que o 5.1. No Pro e nos assentos padrão do Team, o Fable usa no máximo 50% do limite semanal; a própria Anthropic recomenda começar o trabalho com o Opus 5.5 e subir para o Fable só nas tarefas mais ambiciosas e abertas.",
-      "o_que_muda_pra_voce": "Não troque o modelo de rotina no escuro: pegue os pedidos salvos da prática de Diálogo 'cinco pedidos que você repete', nas práticas de travessia da régua, rode-os no Opus 5.5 e no Fable 5.2 e só mude onde a diferença aparecer. Se você está no Pro ou num assento padrão do Team, guarde o Fable para tarefas longas e abertas, porque ele consome metade do seu limite semanal antes de travar.",
-      "fonte_url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      "o_que_e": "Em 20 de novembro a Anthropic começou a liberar aos poucos, em beta e desligado por padrão, o computer use para Team e Enterprise: o Claude vê a tela e clica e digita nos apps de desktop que cada pessoa aprova, no Claude Desktop (macOS 14+ e Windows) e, com o acesso ao computador ligado, também pela web e pelo celular. Só Owner ou Primary Owner liga o recurso, pode montar lista de apps liberados ou bloqueados, e a própria Anthropic avisa que não há isolamento: um app aprovado alcança arquivos fora das pastas conectadas, e as capturas de tela ficam salvas na conversa.",
+      "o_que_muda_pra_voce": "Antes de ligar, escreva a política de bolso da prática de Discernimento das práticas de travessia, na régua (de Operador para Orquestrador): três apps onde o Claude entra, três onde não entra e o porquê de cada um, e use isso como lista de apps liberados. Na hora de aprovar cada app, faça a pergunta da prática de Responsabilidade da mesma transição: eu entendo o que ele vai fazer, verifico e consigo interromper? Deixe de fora apps com dado de cliente ou acesso a pagamentos enquanto for beta. A disponibilidade varia por organização.",
+      "fonte_url": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans"
     }
   ]
 }
