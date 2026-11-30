@@ -1,15 +1,31 @@
 {
-  "edicao": 7,
-  "data": "23 de novembro de 2026",
-  "chamada": "Semana de ajustes pequenos: a novidade que conta é o Claude passando a operar o computador nas empresas, e as notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial.",
+  "edicao": 8,
+  "data": "30 de novembro de 2026",
+  "chamada": "O Claude passa a entregar o trabalho onde ele mora: manda arquivos para os apps conectados e transforma artifacts em programas no seu computador. As notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial esta semana.",
   "itens": [
     {
-      "titulo": "Claude opera apps do seu computador nos planos Team e Enterprise",
+      "titulo": "Claude envia arquivos para apps conectados e traz arquivos deles",
+      "plataforma": "Claude",
+      "bloco": "operador",
+      "o_que_e": "Desde 24 de novembro, em beta e com liberação gradual, o Claude pode mandar um arquivo (inclusive um que ele mesmo criou) para um app conectado, como um armazenamento na nuvem, e salvar na conversa um arquivo que esse app oferece. Vale no Pro, Max e Ultra; no Team e no Enterprise fica desligado até um Owner ligar, e conectores personalizados ainda não suportam a transferência.",
+      "o_que_muda_pra_voce": "Pare de baixar e subir à mão o que o Claude produz: no fim do pedido, diga para onde o arquivo vai (pasta, nome, formato) e deixe ele entregar. Antes de aprovar o primeiro envio para cada app, aplique a prática de Responsabilidade das práticas de travessia, na régua: abra o arquivo e releia como se fosse assinar embaixo, porque ele vai chegar à pasta do time com o seu nome. Ao trazer arquivos de fora, lembre que a própria Anthropic avisa que eles podem conter texto feito para enganar o Claude: conecte só apps em que você confia. Comece uma conversa nova depois de atualizar o app; a disponibilidade varia por plano e organização.",
+      "fonte_url": "https://support.claude.com/en/articles/18534325"
+    },
+    {
+      "titulo": "Artifact do Claude vira app instalado no Mac ou no Windows (beta)",
       "plataforma": "Claude",
       "bloco": "orquestrador",
-      "o_que_e": "Em 20 de novembro a Anthropic começou a liberar aos poucos, em beta e desligado por padrão, o computer use para Team e Enterprise: o Claude vê a tela e clica e digita nos apps de desktop que cada pessoa aprova, no Claude Desktop (macOS 14+ e Windows) e, com o acesso ao computador ligado, também pela web e pelo celular. Só Owner ou Primary Owner liga o recurso, pode montar lista de apps liberados ou bloqueados, e a própria Anthropic avisa que não há isolamento: um app aprovado alcança arquivos fora das pastas conectadas, e as capturas de tela ficam salvas na conversa.",
-      "o_que_muda_pra_voce": "Antes de ligar, escreva a política de bolso da prática de Discernimento das práticas de travessia, na régua (de Operador para Orquestrador): três apps onde o Claude entra, três onde não entra e o porquê de cada um, e use isso como lista de apps liberados. Na hora de aprovar cada app, faça a pergunta da prática de Responsabilidade da mesma transição: eu entendo o que ele vai fazer, verifico e consigo interromper? Deixe de fora apps com dado de cliente ou acesso a pagamentos enquanto for beta. A disponibilidade varia por organização.",
-      "fonte_url": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans"
+      "o_que_e": "Um artifact criado pelo Claude pode ser instalado como app no Claude Desktop para Mac ou Windows, com janela e ícone próprios, pelo menu do título em 'Install as app'. Cada acesso ao sistema (notificações, atalhos, ícone na barra, acesso total ao computador) pede sua permissão, e a Anthropic avisa que não revisa esses apps e que o acesso total pode rodar programas e apagar arquivos.",
+      "o_que_muda_pra_voce": "Aquela calculadora, checklist ou painel que você refaz no chat toda semana pode virar um programa que fica aberto na sua mesa. Antes de instalar o primeiro, volte à política de bolso da prática de Discernimento das práticas de travessia, na régua, e acrescente uma linha: quais permissões um app feito pelo Claude pode receber. Regra de partida: notificações e atalhos, sim; acesso total ao computador, nunca para app feito fora da sua organização. Toda atualização do app pede a permissão de novo; leia antes de clicar em Permitir. No Enterprise, depende de o Owner ligar; no Team, o acesso total depende do admin.",
+      "fonte_url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+    },
+    {
+      "titulo": "Resumo mensal do Claude sai do beta e passa a incluir tarefas na nuvem",
+      "plataforma": "Claude",
+      "bloco": "executor",
+      "o_que_e": "O resumo mensal (Reflect, nas Configurações) deixou o beta em 24 de novembro e agora inclui sessões do Claude Code e tarefas do Cowork rodadas na nuvem; também é possível apagar resumos guardados. Vale nos planos Free, Pro, Max e Ultra, na web, no Desktop e no celular.",
+      "o_que_muda_pra_voce": "Use o resumo de novembro como matéria-prima da prática de Diálogo 'cinco pedidos que você repete', nas práticas de travessia da régua: em vez de tentar lembrar o que você pede toda semana, leia o resumo, marque os pedidos que aparecem mais de uma vez e escolha o próximo que vira skill ou tarefa agendada. Se o resumo trouxer algo de cliente que você não quer guardado, agora dá para apagá-lo. Quem está em Team ou Enterprise não tem o recurso.",
+      "fonte_url": "https://support.claude.com/en/articles/12138966-release-notes"
     }
   ]
 }
