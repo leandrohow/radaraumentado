@@ -1,47 +1,47 @@
 {
-  "edicao": 9,
-  "data": "7 de dezembro de 2026",
-  "chamada": "Semana de mudança de endereço: o Claude puxa para dentro dele o que vivia em separado, e duas datas pedem ação já (8 de dezembro para o Sonnet 4.6, 14 de dezembro para o Claude Design). As notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial esta semana.",
+  "edicao": 10,
+  "data": "14 de dezembro de 2026",
+  "chamada": "Semana de agentes que agem sem você pedir: o Duet abre para todos, o Claude atende marcado no Slack e as ferramentas de escrita do Microsoft 365 ligam sozinhas, enquanto o Dispatch sai do ar. Hora de revisar o que roda com e sem aprovação. As notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial esta semana.",
   "itens": [
     {
-      "titulo": "Sonnet 4.6 sai do seletor de modelos do Claude em 8 de dezembro",
-      "plataforma": "Claude",
-      "bloco": "executor",
-      "o_que_e": "A Anthropic avisou que o Claude Sonnet 4.6 deixa o seletor de modelos nos planos Free, Pro, Max e Ultra em 8 de dezembro, e pede que as conversas sejam trocadas para o Claude Sonnet 5.5 antes disso. O aviso não diz o que acontece com conversas antigas depois da data.",
-      "o_que_muda_pra_voce": "Se você ainda usa o Sonnet 4.6, troque hoje para o Sonnet 5.5 e rode de novo os pedidos que você salvou na prática de Diálogo 'cinco pedidos que você repete', nas práticas de travessia da régua: modelo novo pode responder diferente ao mesmo texto. Nas primeiras entregas, aplique a prática de Critério da mesma página (o dado confere? a lógica fecha?) antes de confiar no resultado como confiava no anterior. Ajuste o pedido salvo onde a resposta mudou.",
-      "fonte_url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
-    },
-    {
-      "titulo": "Claude Design muda para dentro do Claude; site próprio fecha em 14/12",
-      "plataforma": "Claude",
-      "bloco": "operador",
-      "o_que_e": "O Claude Design passou a ser um tipo de artifact dentro do Claude, em todos os planos, e o site separado claude.ai/design fecha em 14 de dezembro. O botão 'Move to Claude' chega aos planos pagos em etapas; a mudança não pode ser desfeita, não leva conversas nem comentários, e o projeto original fica só para leitura.",
-      "o_que_muda_pra_voce": "Abra seus projetos no Claude Design esta semana e decida um por um: mover para o Claude ou baixar o ZIP. Antes de mover, copie para dentro do projeto as decisões que só estão nos comentários, porque eles não vão junto. Se o seu design system é o artefato da prática de Diálogo 'padrão que outra pessoa usa sem você explicar', nas práticas de travessia da régua, avise o time do novo endereço e observe onde as pessoas travam para achá-lo. Em organização com HIPAA, um Owner precisa ligar Artifacts e Design antes da mudança.",
-      "fonte_url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
-    },
-    {
-      "titulo": "Novo Projects do Claude roda trabalho em threads paralelas (beta)",
-      "plataforma": "Claude",
-      "bloco": "operador",
-      "o_que_e": "Desde 30 de novembro, em beta nos planos Team e Enterprise, o novo Projects divide trabalho relacionado em threads que o Claude executa em paralelo, avisando quando uma delas precisa de você. As instruções do projeto são definidas uma vez e valem para todas as threads; um Owner precisa ligar o recurso nas configurações da organização.",
-      "o_que_muda_pra_voce": "Escolha um trabalho recorrente com várias frentes (um relatório com partes independentes, uma pesquisa em várias fontes) e monte um projeto para ele. Nas instruções do projeto, escreva a política de bolso da prática de Discernimento para quem vai virar Orquestrador, nas práticas de travessia da régua: três regras de onde a IA entra e três de onde não entra. Assim cada thread nasce com o seu critério, não só com o seu pedido. Se o recurso não aparecer, peça ao Owner da organização.",
-      "fonte_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-    },
-    {
-      "titulo": "Claude Team ganha página única de plugins, skills e conectores",
+      "titulo": "Dispatch sai do ar no Claude Cowork; dados podem ser salvos por 30 dias",
       "plataforma": "Claude",
       "bloco": "orquestrador",
-      "o_que_e": "Uma página de Plugins, na web e no app de desktop, reúne em um lugar a busca, a instalação e a gestão de skills, conectores e plugins. Começou a chegar ao plano Team em 30 de novembro, com o Enterprise nas próximas semanas; se Skills estiverem desligadas na organização, os plugins ficam bloqueados no desktop.",
-      "o_que_muda_pra_voce": "Abra a página e faça o inventário: o que está instalado, o que ninguém usa, o que falta. Use a lista para a prática de Diálogo para quem vai virar Orquestrador, nas práticas de travessia da régua: pegue o seu melhor padrão de pedido, transforme em skill, e confira se um colega consegue achá-la e usá-la por essa página sem você explicar. Se a página mostrar plugins bloqueados, o Owner precisa ligar Skills nas configurações da organização.",
-      "fonte_url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+      "o_que_e": "O Dispatch foi aposentado para todos em 11 de dezembro: não dá mais para enviar mensagens por ele, e as tarefas agendadas criadas nele deixaram de rodar no seu computador. Memória, conversas e lista de tarefas não migram sozinhas; a opção de baixar (ou copiar para um projeto privado, no Pro, Max e Ultra) fica disponível por pelo menos 30 dias, em Configurações > Desktop app, no computador onde você usava o Dispatch.",
+      "o_que_muda_pra_voce": "Se alguma rotina sua rodava pelo Dispatch, ela parou em silêncio. Abra o app de desktop esta semana, baixe memória, conversas e lista de tarefas, e recrie as tarefas no Cowork, que agora roda na nuvem. Ao recriar, refaça a prática 'A rotina que roda sozinha — em ensaio', na trilha de multiplicadores: escreva de novo o critério de sucesso e os pontos onde ela para e pede sua aprovação, em vez de copiar a tarefa antiga como estava.",
+      "fonte_url": "https://claude.com/changelog/dispatch-is-now-retired"
     },
     {
-      "titulo": "Claude chega ao Apple Watch: voz e aprovação de ações no pulso",
+      "titulo": "Claude Duet sai da prévia; no Team liga sozinho em 17 de dezembro",
       "plataforma": "Claude",
-      "bloco": "executor",
-      "o_que_e": "Desde 1º de dezembro, o Claude funciona no Apple Watch em todos os planos: dá para começar uma conversa por voz e aprovar ações pelo relógio, com o iPhone por perto. No Enterprise vem desligado até um Owner ligar, e não está disponível para organizações com HIPAA.",
-      "o_que_muda_pra_voce": "Antes de aprovar a primeira ação pelo relógio, responda para você mesmo a pergunta da prática de Responsabilidade para quem vai virar Orquestrador, nas práticas de travessia da régua: isto está na minha mão, eu entendo, verifico e consigo interromper? Na tela do pulso você lê menos; defina quais ações aceita aprovar ali (lembrete, rascunho) e quais esperam o computador (envio para cliente, qualquer coisa que apague ou pague). Para quem pensa andando, a conversa por voz no relógio serve para capturar a ideia na hora e retomá-la depois no Claude.",
-      "fonte_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+      "bloco": "orquestrador",
+      "o_que_e": "O Duet, agente que olha ferramentas conectadas como e-mail e agenda e começa tarefas sem esperar pedido, saiu da prévia de pesquisa e não tem mais lista de espera nos planos Pro, Max, Ultra e Team, em iOS, Android, Mac e web. No Team, ele liga em 17 de dezembro, a menos que o Owner desligue antes. A Anthropic diz que ele pergunta antes de ações importantes, como enviar e-mail ou comprar, mas nem sempre, por exemplo em tarefas agendadas. Ainda não está disponível no Espaço Econômico Europeu, no Reino Unido e na Suíça.",
+      "o_que_muda_pra_voce": "Antes de deixar o Duet ligado, liste os conectores que ele vai enxergar e aplique a pergunta da prática de Responsabilidade para quem vai virar Orquestrador, nas práticas de travessia da régua: eu entendo o que ele vai fazer, verifico e consigo interromper? Como ele nem sempre pede aprovação em tarefa agendada, não agende nada que envie, pague ou apague. Se você é Owner de um plano Team, decida até 17 de dezembro se o time começa com ele ligado ou desligado.",
+      "fonte_url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+      "titulo": "Escrita no Microsoft 365 liga por padrão, com 'Always ask'",
+      "plataforma": "Claude",
+      "bloco": "orquestrador",
+      "o_que_e": "Desde 9 de dezembro, aos poucos, as ferramentas de escrita do conector Microsoft 365 que vinham desligadas e que nenhum admin bloqueou passam a ligar, com a opção 'Always ask', em organizações Team e Enterprise que adicionaram o conector antes de 9 de novembro. Ao salvar as configurações, escolhas antigas de 'Always allow' dos membros podem voltar a valer, e o Claude pode deixar de pedir aprovação, inclusive em algumas tarefas agendadas.",
+      "o_que_muda_pra_voce": "Se você é admin, abra hoje as configurações de Conectores e bloqueie as ferramentas de escrita que o time não deve usar; o bloqueio vale na hora. Se você é membro, confira em quais ferramentas do Microsoft 365 você marcou 'Always allow' e volte para 'Always ask' nas que mexem em e-mail ou arquivo de cliente. Leve a decisão para a política de bolso da prática de Discernimento para quem vai virar Orquestrador, nas práticas de travessia da régua: uma linha dizendo onde o Claude pode escrever sem perguntar.",
+      "fonte_url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+    },
+    {
+      "titulo": "Claude Tag no Slack sai do beta para Team e Enterprise",
+      "plataforma": "Claude",
+      "bloco": "orquestrador",
+      "o_que_e": "Qualquer pessoa num canal do Slack onde o Claude foi adicionado pode marcá-lo numa thread e passar um trabalho: ele publica uma lista de passos ali, vai atualizando e entrega o resultado na mesma thread. Disponível nos planos Team e Enterprise; um Owner da organização precisa configurar, e o Claude precisa ser adicionado ao canal.",
+      "o_que_muda_pra_voce": "Escolha um canal com pedido repetido (status de projeto, resumo de reunião, levantamento de dados) e peça ao Owner para adicionar o Claude só nele. Use o canal como teste da prática de Diálogo 'padrão que outra pessoa usa sem você explicar', nas práticas de travessia da régua: fixe no canal o seu melhor modelo de pedido e observe se os colegas conseguem marcar o Claude e receber o resultado certo sem você no meio. Lembre que todo mundo no canal pode acioná-lo; não o coloque em canal onde circula dado que nem todos ali deveriam ver.",
+      "fonte_url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+    },
+    {
+      "titulo": "Explore: vitrine de artifacts dos colegas para usar ou copiar (beta)",
+      "plataforma": "Claude",
+      "bloco": "operador",
+      "o_que_e": "A nova página Explore, em beta na web e no desktop, mostra artifacts que colegas compartilharam com a empresa, como painéis e calculadoras. Dá para usar como está ou clicar em 'Make your own' para ter uma cópia privada e alterá-la com o Claude. Vem ligada por padrão no Team; no Enterprise, um Owner precisa ligar. A cópia de um colega pode levar os arquivos do artifact e os dados salvos a que esse colega tem acesso.",
+      "o_que_muda_pra_voce": "Antes de construir uma ferramenta do zero, procure no Explore se alguém já fez algo parecido e parta de 'Make your own'. Se você tem um artifact que o time usa, compartilhe com a empresa e deixe 'Show on Explore' ligado, mas antes aplique a prática de Responsabilidade das práticas de travessia, na régua: releia o artifact como se fosse assinar embaixo e tire dado de cliente ou número sensível que iria junto na cópia de quem o adaptar.",
+      "fonte_url": "https://claude.com/changelog/explore-is-now-in-beta"
     }
   ]
 }
