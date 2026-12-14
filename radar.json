@@ -4,7 +4,7 @@
   "chamada": "Semana de agentes que agem sem você pedir: o Duet abre para todos, o Claude atende marcado no Slack e as ferramentas de escrita do Microsoft 365 ligam sozinhas, enquanto o Dispatch sai do ar. Hora de revisar o que roda com e sem aprovação. As notas de ChatGPT e Gemini não puderam ser conferidas na fonte oficial esta semana.",
   "itens": [
     {
-      "titulo": "Dispatch sai do ar no Claude Cowork; dados podem ser salvos por 30 dias",
+      "titulo": "Dispatch sai do ar no Cowork; salve seus dados em até 30 dias",
       "plataforma": "Claude",
       "bloco": "orquestrador",
       "o_que_e": "O Dispatch foi aposentado para todos em 11 de dezembro: não dá mais para enviar mensagens por ele, e as tarefas agendadas criadas nele deixaram de rodar no seu computador. Memória, conversas e lista de tarefas não migram sozinhas; a opção de baixar (ou copiar para um projeto privado, no Pro, Max e Ultra) fica disponível por pelo menos 30 dias, em Configurações > Desktop app, no computador onde você usava o Dispatch.",
